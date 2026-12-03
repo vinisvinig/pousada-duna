@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pousada Duna | Lençóis Maranhenses, Barreirinhas (MA)</title>
+<meta name="description" content="Chalés de frente pro rio Preguiças, passeios para a Lagoa Azul e Lagoa Bonita e transfer de São Luís. Pousada Duna, Barreirinhas, Lençóis Maranhenses.">
+<meta name="theme-color" content="#4FB3F0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--areia:#F5EEE2;--tinta:#16252E;--cinza:#5E6A70;--lagoa:#14A9A6;--sol:#F27A4B;--linha:#E2D8C7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--areia);color:var(--tinta);font:400 17px/1.55 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+nav{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:22px 40px;color:#fff;transition:background .3s,color .3s}
+nav.solid{background:rgba(245,238,226,.9);backdrop-filter:blur(10px);color:var(--tinta)}
+.marca{font:800 20px 'Unbounded';letter-spacing:.06em}
+.marca span{font:600 11px 'Plus Jakarta Sans';letter-spacing:.2em;margin-left:10px;opacity:.8}
+nav .lk{display:flex;gap:30px;font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--tinta);padding:13px 22px;border-radius:99px;font-weight:700;font-size:15px;transition:transform .2s,background .2s,color .2s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+nav.solid .btn,.btn.esc{background:var(--tinta);color:#fff}
+.btn.esc:hover{background:var(--lagoa)}
+
+/* HERO */
+.hero{height:330vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;background:linear-gradient(#3E9FE6,#9ED4F5 55%,#DDF0FA)}
+.ceu{position:absolute;inset:0}
+#estrelas{position:absolute;inset:0;opacity:0}
+#sol{position:absolute;width:15vmin;height:15vmin;border-radius:50%;left:68%;background:radial-gradient(circle,#FFF8E1 0 55%,#FFE08A 70%,rgba(255,224,138,0) 72%);box-shadow:0 0 120px 40px rgba(255,236,170,.55)}
+#titulo{position:absolute;left:0;right:0;text-align:center;font:800 clamp(100px,23vw,400px)/.8 'Unbounded';letter-spacing:-.02em;color:#fff;text-shadow:0 20px 60px rgba(20,60,110,.18);will-change:transform}
+.camada{position:absolute;overflow:hidden;left:-5%;width:110%;bottom:0;will-change:transform}
+.camada svg{display:block;width:100%;height:auto}
+.tinta{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;-webkit-mask:var(--m) center/100% 100% no-repeat;mask:var(--m) center/100% 100% no-repeat}
+#lua{position:absolute;right:16%;top:16%;width:7vmin;height:7vmin;border-radius:50%;background:#FFF7DD;box-shadow:0 0 60px 10px rgba(255,247,221,.35);opacity:0}
+.hero-txt{position:absolute;left:40px;bottom:36px;color:var(--tinta);max-width:420px;font-size:17px;font-weight:600}
+.hero-txt b{display:block;font:600 13px 'Plus Jakarta Sans';letter-spacing:.22em;text-transform:uppercase;margin-bottom:10px}
+.fr{position:absolute;left:0;right:0;top:20%;text-align:center;color:#fff;padding:0 20px;opacity:0;pointer-events:none}
+.fr h2{font:800 clamp(34px,4.6vw,76px)/1.06 'Unbounded';letter-spacing:-.02em;max-width:16ch;margin:0 auto;text-shadow:0 8px 40px rgba(40,20,60,.3)}
+.fr p{margin-top:16px;font-size:18px;font-weight:500;opacity:.92}
+.relogio{position:absolute;right:40px;bottom:36px;color:var(--tinta);font:700 15px 'Plus Jakarta Sans';letter-spacing:.14em;display:flex;align-items:center;gap:10px;transition:color .4s}
+.relogio.noite{color:#fff}
+.relogio i{width:9px;height:9px;border-radius:50%;background:currentColor;animation:pi 1.6s infinite}
+@keyframes pi{50%{opacity:.3}}
+
+section{padding:130px 40px}
+.kick{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--lagoa);margin-bottom:20px}
+h2.t{font:800 clamp(40px,5.2vw,84px)/1.02 'Unbounded';letter-spacing:-.03em}
+h2.t span{color:var(--sol)}
+.wrap{max-width:1360px;margin:0 auto}
+.topo{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:56px}
+.topo p{max-width:380px;color:var(--cinza)}
+
+/* quartos */
+.quartos{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.q{border-radius:24px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .4s}
+.q:hover{transform:translateY(-6px)}
+.q figure{aspect-ratio:4/3.3;overflow:hidden}
+.q img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.q:hover img{transform:scale(1.06)}
+.q>div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:14px;flex:1;justify-content:space-between}
+.q h3{font:600 22px/1.2 'Unbounded';letter-spacing:-.01em}
+.q small{display:block;color:var(--cinza);font-size:14px;margin-top:6px}
+.q span{font-weight:700;white-space:nowrap;font-size:15px}
+.q span em{font-style:normal;font-weight:500;color:var(--cinza);font-size:13px}
+
+/* passeios horizontais */
+.passeios{height:360vh;position:relative;background:var(--tinta);color:#fff}
+.pst{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.pst .cab{padding:0 40px;margin-bottom:34px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.pst .cab p{max-width:360px;opacity:.75}
+.trilho{display:flex;gap:24px;padding:0 40px;will-change:transform}
+.card{flex:0 0 min(62vw,860px);height:min(58vh,560px);border-radius:26px;overflow:hidden;position:relative}
+.card img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.card .inf{position:absolute;inset:auto 0 0;padding:90px 30px 28px;background:linear-gradient(transparent,rgba(6,20,28,.75));display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.card h3{font:800 clamp(28px,3vw,46px)/1 'Unbounded';letter-spacing:-.02em}
+.card .inf p{opacity:.85;margin-top:8px;max-width:420px}
+.card .n{font:600 14px 'Plus Jakarta Sans';letter-spacing:.16em;border:1.5px solid rgba(255,255,255,.6);border-radius:99px;padding:8px 14px;white-space:nowrap}
+.barra{margin:34px 40px 0;height:3px;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--lagoa);width:0}
+
+/* reserva */
+.reserva{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.reserva .ft{border-radius:28px;overflow:hidden;aspect-ratio:1/1.05}
+.reserva .ft img{width:100%;height:100%;object-fit:cover}
+.form{margin-top:36px;background:#fff;border-radius:22px;padding:10px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:0}
+.form label{padding:14px 18px;border-right:1px solid var(--linha);display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza)}
+.form label:nth-child(3){border:0}
+.form input,.form select{border:0;outline:0;background:none;font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--tinta);width:100%}
+.form .btn{grid-column:1/-1;justify-content:center;margin-top:8px;padding:18px}
+.reserva ul{list-style:none;margin-top:28px;display:grid;gap:12px;color:var(--cinza)}
+.reserva li:before{content:"✓";color:var(--lagoa);font-weight:700;margin-right:10px}
+
+footer{background:var(--tinta);color:#CAD3D6;padding:70px 40px 34px}
+.rod{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;max-width:1360px;margin:0 auto}
+.rod h4{color:#fff;font:600 14px 'Plus Jakarta Sans';letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.rod .marca{color:#fff;font-size:44px;display:block;margin-bottom:14px}
+.fim{max-width:1360px;margin:50px auto 0;padding-top:24px;border-top:1px solid #2C3D46;display:flex;justify-content:space-between;font-size:14px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,140px);background:var(--tinta);color:#fff;padding:14px 22px;border-radius:14px;font-size:15px;z-index:99;transition:transform .4s;max-width:90vw}
+.toast.on{transform:translate(-50%,0)}
+
+@media (max-width:820px){
+  nav{padding:16px 18px}nav .lk{display:none}.btn{padding:11px 16px;font-size:14px}
+  .hero{height:300vh}
+  .camada{width:320%;left:-110%}
+  #titulo{font-size:27vw}
+  .hero-txt{left:18px;right:18px;bottom:26px;font-size:16px}
+  .relogio{display:none}
+  section{padding:90px 18px}
+  .topo{flex-direction:column;align-items:flex-start}
+  .quartos{grid-template-columns:1fr}
+  .pst .cab{padding:0 18px;flex-direction:column;align-items:flex-start}
+  .trilho{padding:0 18px;gap:14px}.card{flex-basis:84vw;height:58vh}
+  .barra{margin:24px 18px 0}
+  .reserva{grid-template-columns:1fr;gap:40px}
+  .form{grid-template-columns:1fr}.form label{border-right:0;border-bottom:1px solid var(--linha)}
+  .rod{grid-template-columns:1fr}
+  footer{padding:60px 18px 28px}.fim{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+<nav id="nav"><a class="marca" href="#">DUNA<span>POUSADA</span></a><div class="lk"><a href="#quartos">Quartos</a><a href="#passeios">Passeios</a><a href="#reserva">Reservar</a></div><a class="btn" href="#reserva">Ver datas</a></nav>
+
+<header class="hero" id="hero">
+  <div class="stage" id="stage">
+    <div class="ceu" id="ceu"></div>
+    <canvas id="estrelas"></canvas>
+    <div id="sol"></div><div id="lua"></div>
+    <div id="camadas"></div>
+    <div class="fr" id="fr1"><h2>Onde o asfalto acaba, a pousada começa.</h2><p>Barreirinhas, porta de entrada dos Lençóis Maranhenses.</p></div>
+    <div class="fr" id="fr2"><h2>E o pôr do sol é na duna.</h2><p>A 10 minutos de jardineira, todo fim de tarde.</p></div>
+    <div class="hero-txt" id="htxt"><b>Lençóis Maranhenses · MA</b>12 chalés de frente pro rio Preguiças, café da manhã com tapioca e passeio pras lagoas saindo da porta.</div>
+    <div class="relogio" id="rel"><i></i><span id="hora">10:00</span> NAS DUNAS</div>
+  </div>
+</header>
+
+<section id="quartos">
+  <div class="wrap">
+    <div class="topo rv"><div><div class="kick">Quartos</div><h2 class="t">Pra voltar da lagoa <span>e apagar.</span></h2></div><p>Ar-condicionado, rede na varanda e enxoval de algodão. Diárias com café da manhã para duas pessoas.</p></div>
+    <div class="quartos">
+      <a class="q rv" href="#" data-wa="Oi! Quero saber das datas do Chalé Rio na Pousada Duna."><figure><img src="assets/quarto-1.webp" alt="Chalé de madeira com cama de casal e mosquiteiro" loading="lazy"></figure><div><div><h3>Chalé Rio</h3><small>Casal · varanda com rede</small></div><span>R$ 690 <em>/noite</em></span></div></a>
+      <a class="q rv" href="#" data-wa="Oi! Quero saber das datas da Suíte Mirante na Pousada Duna."><figure><img src="assets/quarto-2.webp" alt="Suíte com teto alto de madeira e janela grande" loading="lazy"></figure><div><div><h3>Suíte Mirante</h3><small>Casal · teto de 6 m</small></div><span>R$ 840 <em>/noite</em></span></div></a>
+      <a class="q rv" href="#" data-wa="Oi! Quero saber das datas do Chalé Mata na Pousada Duna."><figure><img src="assets/quarto-3.webp" alt="Quarto de madeira com porta de vidro para a mata" loading="lazy"></figure><div><div><h3>Chalé Mata</h3><small>Até 3 pessoas · deck</small></div><span>R$ 760 <em>/noite</em></span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="passeios" id="passeios" style="padding:0">
+  <div class="pst">
+    <div class="cab rv"><div><div class="kick">Passeios</div><h2 class="t">Saindo da <span>nossa porta.</span></h2></div><p>A gente agenda com guias credenciados de Barreirinhas. Jardineira 4x4 busca na pousada.</p></div>
+    <div class="trilho" id="trilho">
+      <div class="card"><img src="assets/lagoa-azul.webp" alt="Lagoa de água verde entre dunas brancas" loading="lazy"><div class="inf"><div><h3>Lagoa Azul</h3><p>Meio dia · a mais famosa, melhor de junho a setembro</p></div><span class="n">01</span></div></div>
+      <div class="card"><img src="assets/lagoa-bonita.webp" alt="Dunas e lagoa sob céu azul" loading="lazy"><div class="inf"><div><h3>Lagoa Bonita</h3><p>Tarde · subida na duna alta e pôr do sol</p></div><span class="n">02</span></div></div>
+      <div class="card"><img src="assets/atins.webp" alt="Pessoa sentada no alto de uma duna diante de uma lagoa" loading="lazy"><div class="inf"><div><h3>Atins</h3><p>Dia inteiro · lancha pelo Preguiças até o mar</p></div><span class="n">03</span></div></div>
+      <div class="card"><img src="assets/vassouras.webp" alt="Curva de duna sobre lagoa calma" loading="lazy"><div class="inf"><div><h3>Pequenos Lençóis</h3><p>Manhã · Vassouras, Mandacaru e os macaquinhos</p></div><span class="n">04</span></div></div>
+    </div>
+    <div class="barra"><i id="barra"></i></div>
+  </div>
+</section>
+
+<section id="reserva">
+  <div class="wrap reserva">
+    <div class="rv">
+      <div class="kick">Reservar</div><h2 class="t">Escolha as datas. <span>A gente cuida do resto.</span></h2>
+      <div class="form">
+        <label>Chegada<input type="date" id="ini"></label>
+        <label>Saída<input type="date" id="fim"></label>
+        <label>Hóspedes<select id="hosp"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+        <button class="btn esc" id="reservar">Consultar no WhatsApp</button>
+      </div>
+      <ul><li>Transfer de São Luís (4h) sob consulta</li><li>Café da manhã regional incluso</li><li>Cancelamento grátis até 15 dias antes</li></ul>
+    </div>
+    <div class="ft rv"><img src="assets/varanda.webp" alt="Varanda de madeira aberta para a vegetação" loading="lazy"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="rod">
+    <div><span class="marca">DUNA</span><p>Pousada em Barreirinhas, Maranhão. Na beira do rio Preguiças, a 10 minutos da entrada do Parque Nacional.</p></div>
+    <div><h4>Endereço</h4><p>Rua Beira Rio, 300<br>Barreirinhas (MA)</p></div>
+    <div><h4>Contato</h4><p><a href="#" data-wa="Oi! Vim pelo site da Pousada Duna.">(98) 90000-0000</a><br>@pousada.duna</p></div>
+  </div>
+  <div class="fim"><span>© 2026 Pousada Duna</span><span>Site de demonstração</span></div>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const WHATSAPP=''; // ex.: '5598900000000'. Vazio = modo demonstração
+const $=s=>document.querySelector(s);
+function wa(msg){
+  if(WHATSAPP){open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg),'_blank');return}
+  const t=$('#toast');t.textContent='Demonstração: abriria o WhatsApp com "'+msg+'"';t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),3400);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-wa]');if(b){e.preventDefault();wa(b.dataset.wa)}});
+
+/* ---------- dunas procedurais ---------- */
+function rnd(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+// cada camada: altura relativa (do viewBox 1600xH), cor da areia, cor da sombra, lagoa atrás?
+const CAM=[
+  {h:330,base:250,amp:46,n:5,areia:['#F4F1EC','#E3DCD2'],sombra:'#C9C3C4',seed:3,lagoa:null,vel:.15},
+  {h:300,base:205,amp:56,n:4,areia:['#FBF8F2','#ECE3D4'],sombra:'#D7CBBB',seed:11,lagoa:'#2FB7C2',vel:.3},
+  {h:260,base:150,amp:70,n:3,areia:['#FFFDF8','#F1E7D6'],sombra:'#DCCDB6',seed:21,lagoa:'#17A2AE',vel:.55},
+  {h:210,base:92,amp:80,n:2,areia:['#FFFFFF','#F4EAD8'],sombra:'#E0CFB2',seed:5,lagoa:'#0F95A3',vel:.9}
+];
+const camEl=[],TIT_ATRAS=1; // título fica atrás da camada 1
+function crista(c){
+  const r=rnd(c.seed),pts=[];const W=1600;const seg=W/c.n;
+  for(let i=0;i<=c.n;i++){const x=i*seg+(r()-.5)*seg*.35;pts.push({x,top:c.base-c.amp*(.6+r()*.5),vale:c.base+c.amp*(.25+r()*.3)})}
+  // monta curva: vale -> crista (subida suave à esquerda) -> vale (descida íngreme à direita)
+  const P=[];P.push([-40,pts[0].vale]);
+  for(let i=0;i<pts.length;i++){const p=pts[i];const nx=pts[i+1]?pts[i+1].x:W+80;P.push([p.x+seg*.32,p.top]);P.push([p.x+seg*.52,(p.top+p.vale)/2+c.amp*.15]);P.push([Math.min(nx,p.x+seg*.82),p.vale])}
+  return P;
+}
+function suave(P){let d=`M${P[0][0]},${P[0][1]}`;for(let i=0;i<P.length-1;i++){const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||p2;const t=.18;d+=`C${p1[0]+(p2[0]-p0[0])*t},${p1[1]+(p2[1]-p0[1])*t} ${p2[0]-(p3[0]-p1[0])*t},${p2[1]-(p3[1]-p1[1])*t} ${p2[0]},${p2[1]}`}return d}
+CAM.forEach((c,i)=>{
+  const P=crista(c),d=suave(P),H=c.h;
+  const pathFill=d+`L1680,${H}L-40,${H}Z`;
+  // sombra: das cristas para a direita (face de avalanche)
+  let sombras='';
+  for(let k=1;k+2<P.length;k+=3){const a=P[k],b=P[k+1],v=P[k+2];sombras+=`<path d="M${a[0]},${a[1]}C${a[0]+20},${a[1]+10} ${b[0]-10},${b[1]-12} ${b[0]},${b[1]}S${v[0]-30},${v[1]} ${v[0]},${v[1]}L${v[0]-40},${H}L${a[0]-60},${H}Z" fill="url(#s${i})" opacity=".85"/>`}
+  const el=document.createElement('div');el.className='camada';el.dataset.i=i;
+  el.innerHTML=`<svg viewBox="0 0 1600 ${H}" preserveAspectRatio="none">
+    <defs><linearGradient id="a${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.areia[0]}"/><stop offset="1" stop-color="${c.areia[1]}"/></linearGradient>
+    <linearGradient id="s${i}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${c.sombra}" stop-opacity=".9"/><stop offset="1" stop-color="${c.sombra}" stop-opacity="0"/></linearGradient>
+    <linearGradient id="l${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.lagoa||'#000'}" stop-opacity=".9"/><stop offset="1" stop-color="${c.lagoa||'#000'}"/></linearGradient>
+    <clipPath id="c${i}"><path d="${pathFill}"/></clipPath></defs>
+    ${c.lagoa?`<rect x="-40" y="${c.base-c.amp*.05}" width="1720" height="${H}" fill="url(#l${i})"/><rect x="-40" y="${c.base-c.amp*.05}" width="1720" height="3" fill="#fff" opacity=".45"/>`:''}
+    <path d="${pathFill}" fill="url(#a${i})"/>
+    <g clip-path="url(#c${i})">${sombras}</g>
+    <path d="${d}" fill="none" stroke="#fff" stroke-width="2" opacity=".9"/>
+  </svg>`;
+  camEl.push(el);
+});
+const camadas=$('#camadas'),tit=document.createElement('div');tit.id='titulo';tit.textContent='DUNA';
+camEl.forEach((el,i)=>{camadas.append(el);if(i===TIT_ATRAS-1)camadas.append(tit)});
+// a lagoa da camada 1 precisa ficar atrás do título? não: lagoa pertence à camada e o título fica entre 0 e 1
+const tQ=[],tN=[];
+camEl.forEach(el=>{const sv=el.querySelector('svg');const fill=sv.querySelector('path').getAttribute('d');const vb=sv.getAttribute('viewBox');
+  const m=`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='${vb}' preserveAspectRatio='none'><path d='${fill}'/>${CAM[+el.dataset.i].lagoa?`<rect x='-40' y='${CAM[+el.dataset.i].base-CAM[+el.dataset.i].amp*.05}' width='1720' height='2000'/>`:''}</svg>`)}")`;
+  const a=document.createElement('div');a.className='tinta';a.style.setProperty('--m',m);a.style.background='linear-gradient(#F7B48A,#F08A5A)';el.append(a);tQ.push(a);
+  const b=document.createElement('div');b.className='tinta';b.style.setProperty('--m',m);b.style.background='#2B3366';el.append(b);tN.push(b)});
+
+/* estrelas */
+const cv=$('#estrelas'),cx=cv.getContext('2d');
+function estrelas(){cv.width=innerWidth;cv.height=innerHeight*.7;const r=rnd(9);for(let i=0;i<260;i++){cx.fillStyle=`rgba(255,255,255,${.3+r()*.7})`;const s=r()*1.6+.3;cx.beginPath();cx.arc(r()*cv.width,r()*cv.height,s,0,7);cx.fill()}}
+estrelas();addEventListener('resize',estrelas);
+
+/* ---------- animação ---------- */
+const lerp=(a,b,t)=>a+(b-a)*t,cl=(a,b,x)=>Math.min(b,Math.max(a,x)),e4=t=>1-Math.pow(1-t,4);
+function hex(h){return[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]}
+function mix(a,b,t){const A=hex(a),B=hex(b);return`rgb(${A.map((v,i)=>Math.round(lerp(v,B[i],t))).join(',')})`}
+// céu: dia -> tarde -> pôr do sol -> noite
+const CEU=[[0,['#2F8FDF','#86C7F2','#D6EEFA']],[.45,['#3B6FC2','#F2A97C','#FFD9A0']],[.68,['#2A2D6B','#E0646A','#FFB070']],[1,['#070D26','#16204A','#3A3566']]];
+function ceuEm(s){for(let i=0;i<CEU.length-1;i++){const[a,A]=CEU[i],[b,B]=CEU[i+1];if(s<=b){const t=(s-a)/(b-a);return A.map((c,j)=>mix(c,B[j],t))}}return CEU[CEU.length-1][1]}
+const hero=$('#hero'),ceu=$('#ceu'),sol=$('#sol'),lua=$('#lua'),fr1=$('#fr1'),fr2=$('#fr2'),htxt=$('#htxt'),hora=$('#hora');
+let t0=performance.now();
+function quadro(now){
+  const W=innerWidth,H=innerHeight,t=(now-t0)/1000,mob=W<820;
+  const r=hero.getBoundingClientRect(),s=cl(0,1,-r.top/(r.height-H));
+  const C=ceuEm(s);ceu.style.background=`linear-gradient(${C[0]},${C[1]} 58%,${C[2]})`;
+  // camadas entram de baixo, uma depois da outra
+  camEl.forEach((el,i)=>{
+    const c=CAM[i],ent=e4(cl(0,1,(t-.15-i*.16)/1.1));
+    el.style.height=(el.offsetWidth*c.h/1600)+'px';
+    el.firstElementChild.style.height='100%';
+    const lift=[.32,.22,.11,-.01][i]*H*(mob?1.15:1);
+    el.style.transform=`translateY(${(1-ent)*(H*.6)+ -lift + s*H*c.vel*.35}px)`;
+  });
+  // título sobe de trás da duna e depois afunda
+  const tt=e4(cl(0,1,(t-.55)/1.3));
+  const th=tit.getBoundingClientRect().height;
+  tit.style.top=(H*(mob?.44:.5)-th*.62)+'px';
+  tit.style.transform=`translateY(${(1-tt)*H*.45 + s*H*.55}px)`;
+  tit.style.opacity=1-cl(0,1,(s-.55)/.2);
+  // sol desce e some atrás das dunas; lua aparece
+  const sy=lerp(H*.14,H*.86,cl(0,1,s/.72));
+  sol.style.top=sy+'px';sol.style.transform=`scale(${(.5+.5*e4(cl(0,1,(t-.2)/1)))*(1+s*.5)})`;
+  sol.style.background=`radial-gradient(circle,${mix('#FFF8E1','#FFB15E',cl(0,1,s/.6))} 0 55%,${mix('#FFE08A','#FF6E4A',cl(0,1,s/.6))} 70%,rgba(255,224,138,0) 72%)`;
+  lua.style.opacity=cl(0,1,(s-.75)/.15);
+  $('#estrelas').style.opacity=cl(0,1,(s-.72)/.2);
+  // tinta quente e noturna sobre a areia
+  const oq=cl(0,1,(s-.3)/.35)*(1-cl(0,1,(s-.75)/.2))*.8,on=cl(0,1,(s-.7)/.25)*.88;
+  tQ.forEach(e=>e.style.opacity=oq);tN.forEach(e=>e.style.opacity=on);
+  sol.style.opacity=1-cl(0,1,(s-.7)/.1);
+  fr1.style.opacity=cl(0,1,(s-.18)/.1)*(1-cl(0,1,(s-.4)/.1));fr1.style.transform=`translateY(${(1-cl(0,1,(s-.18)/.1))*30}px)`;
+  fr2.style.opacity=cl(0,1,(s-.55)/.1)*(1-cl(0,1,(s-.86)/.1));fr2.style.transform=`translateY(${(1-cl(0,1,(s-.55)/.1))*30}px)`;
+  htxt.style.opacity=cl(0,1,(t-1.4)/.8)*(1-cl(0,1,s/.12));
+  const min=Math.round(lerp(10*60,20*60+30,s));$('#rel').classList.toggle('noite',s>.45);hora.textContent=String(Math.floor(min/60)).padStart(2,'0')+':'+String(min%60).padStart(2,'0');
+  $('#nav').classList.toggle('solid',scrollY>hero.offsetHeight-80);
+  // passeios: trilho horizontal
+  const ps=$('#passeios'),pr=ps.getBoundingClientRect(),pp=cl(0,1,-pr.top/(pr.height-H));
+  const tr=$('#trilho'),max=tr.scrollWidth-W+ (mob?18:40);
+  tr.style.transform=`translateX(${-pp*Math.max(0,max)}px)`;$('#barra').style.width=(pp*100)+'%';
+  tr.querySelectorAll('img').forEach((im,i)=>im.style.transform=`scale(1.12) translateX(${(pp*3-i)*-3}%)`);
+  requestAnimationFrame(quadro);
+}
+requestAnimationFrame(quadro);
+
+/* reserva */
+const hoje=new Date(),d1=new Date(hoje.getTime()+30*864e5),d2=new Date(hoje.getTime()+34*864e5),iso=d=>d.toISOString().slice(0,10);
+$('#ini').value=iso(d1);$('#fim').value=iso(d2);
+const br=v=>v?v.split('-').reverse().join('/'):'';
+$('#reservar').onclick=e=>{e.preventDefault();wa(`Oi! Quero consultar a Pousada Duna: chegada ${br($('#ini').value)}, saída ${br($('#fim').value)}, ${$('#hosp').value} hóspede(s).`)};
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*.08+'s';io.observe(el)});
+</script>
+</body>
+</html>
