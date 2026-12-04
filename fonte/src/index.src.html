@@ -40,7 +40,7 @@ nav.solid .btn,.btn.esc{background:var(--tinta);color:#fff}
 #lua{position:absolute;right:16%;top:16%;width:7vmin;height:7vmin;border-radius:50%;background:#FFF7DD;box-shadow:0 0 60px 10px rgba(255,247,221,.35);opacity:0}
 .hero-txt{position:absolute;left:40px;bottom:36px;color:var(--tinta);max-width:420px;font-size:17px;font-weight:600}
 .hero-txt b{display:block;font:600 13px 'Plus Jakarta Sans';letter-spacing:.22em;text-transform:uppercase;margin-bottom:10px}
-.fr{position:absolute;left:0;right:0;top:20%;text-align:center;color:#fff;padding:0 20px;opacity:0;pointer-events:none}
+.fr{position:absolute;left:50%;width:min(90vw,940px);margin-left:calc(min(90vw,940px) / -2);top:20%;text-align:center;color:#fff;padding:30px 26px 28px;border-radius:26px;background:rgba(22,30,66,.36);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 20px 50px -20px rgba(10,20,50,.45);opacity:0;pointer-events:none}
 .fr h2{font:800 clamp(34px,4.6vw,76px)/1.06 'Unbounded';letter-spacing:-.02em;max-width:16ch;margin:0 auto;text-shadow:0 4px 30px rgba(8,40,90,.45),0 1px 3px rgba(8,40,90,.3)}
 .fr p{margin-top:16px;font-size:18px;font-weight:500;opacity:.92}
 .relogio{position:absolute;right:40px;bottom:36px;color:var(--tinta);font:700 15px 'Plus Jakarta Sans';letter-spacing:.14em;display:flex;align-items:center;gap:10px;transition:color .4s}
@@ -114,7 +114,7 @@ footer{background:var(--tinta);color:#CAD3D6;padding:70px 40px 34px}
   .q figure{aspect-ratio:16/10}
 }
 @media (max-width:820px){
-  nav{padding:16px 18px}nav .lk{display:none}.btn{padding:11px 16px;font-size:14px}
+  nav{padding:calc(24px + env(safe-area-inset-top)) 18px 14px}nav .lk{display:none}.btn{padding:11px 16px;font-size:14px}
   .hero{height:300vh}
   .camada{width:320%;left:-110%}
   #titulo{font-size:27vw}
